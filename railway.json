@@ -1,7 +1,5 @@
 {
-  "$schema": "https://railway.com/railway.schema.json",
-  "deploy": {
-    "startCommand": "/mtg simple-run --debug --doh-ip 8.8.8.8 --prefer-ip prefer-ipv4 --timeout 20s 0.0.0.0:443 \"$SECRET\"",
-    "restartPolicyType": "ALWAYS"
-  }
+  "$schema": "https://railway.app/railway.schema.json",
+  "build": { "builder": "DOCKERFILE", "dockerfilePath": "Dockerfile" },
+  "deploy": { "restartPolicyType": "ALWAYS" }
 }
