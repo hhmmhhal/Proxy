@@ -6,7 +6,7 @@ fi
 # حلقة تعيد التشغيل تلقائيا اذا وقف البروكسي
 while true; do
   echo "starting mtg..."
-  mtg simple-run 0.0.0.0:3128 "$SECRET"
+  mtg simple-run -n 8.8.8.8 0.0.0.0:3128 "$SECRET"
   echo "mtg stopped, restarting in 2s"
   sleep 2
 done
